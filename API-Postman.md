@@ -16,14 +16,13 @@ There are 4 parts in a URL:
 ·         Hostname: The DNS domain name (e.g., www.nowhere123.com) or IP address (e.g., 192.128.1.2) of the server.
 ·         Port: The TCP port number that the server is listening for incoming requests from the clients.
 ·         Path-and-file-name: The name and location of the requested resource, under the server document base directory.
-For example, in the URL http://www.nowhere123.com/docs/index.html, the communication protocol is HTTP; the hostname is www.nowhere123.com. The port number was not specified in the URL, and takes on the default number, which is TCP port 80 for HTTP. The path and file name for the resource to be located is "/docs/index.html".
-HTTP information link:[ https://www.ntu.edu.sg/home/ehchua/programming/webprogramming/http_basics.html](https://www.ntu.edu.sg/home/ehchua/programming/webprogramming/http_basics.html)
+For example, in the URL http://www.nowhere123.com/docs/index.html, the communication protocol is HTTP; the hostname is www.nowhere123.com. The port number was not specified in the URL, and takes on the default number, which is TCP port 80 for HTTP. The path and file name for the resource to be 
 Response Status Code
-1xx (Informational): Request received, server is continuing the process.
-2xx (Success): The request was successfully received, understood, accepted and serviced.
-3xx (Redirection): Further action must be taken in order to complete the request.
-4xx (Client Error): The request contains bad syntax or cannot be understood.
-5xx (Server Error): The server failed to fulfill an apparently valid request.
+* 1xx (Informational): Request received, server is continuing the process.
+* 2xx (Success): The request was successfully received, understood, accepted and serviced.
+* 3xx (Redirection): Further action must be taken in order to complete the request.
+* 4xx (Client Error): The request contains bad syntax or cannot be understood.
+* 5xx (Server Error): The server failed to fulfill an apparently valid request.
 Passing data with your request:
 Httpbin.org/get?name=john&age=30
 Note: Here ? is represent is query parameter.
@@ -317,7 +316,7 @@ Temporary Credentials: Client obtains a set of temporary credentials (request to
 Authorization: Resource owner authorizes the client using the request token.
 Token Exchange: Client exchanges the request token for an access token.
 Access Resource: Client uses the access token to access the protected resources.
-OAuth 2.0: 
+**## OAuth 2.0:** 
 OAuth 2.0 is an updated version of OAuth and provides a more streamlined and extensible framework for authentication and authorization. It simplifies the process by focusing primarily on authorization aspects, while authentication is typically handled separately.
 OAuth 2.0 introduces new terminology and additional components compared to OAuth 1.0. The main entities involved in OAuth 2.0 are the resource owner, client application, authorization server, and resource server.
 The OAuth 2.0 flow involves the following steps:
