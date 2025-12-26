@@ -9,7 +9,7 @@
 * 5xx (Server Error): The server failed to fulfill an apparently valid request.
 
 
-Rest and SOAP difference
+### Rest and SOAP difference
 REST (Representational State Transfer) and SOAP (Simple Object Access Protocol) are two different approaches for web service communication. Here are their main differences:
 1. Protocol:
 REST: It is an architectural style, not a protocol. It relies on standard HTTP methods (GET, POST, PUT, DELETE) for communication.
@@ -86,7 +86,7 @@ API is capable of finding many types of bugs that includes:
 9. Improper errors 
 
 __________________________________________________________________
-What is REST Assured?
+### What is REST Assured?
 Ans:
 REST Assured is a Java library RESTful APIs testing. It is extensively used to test web applications that are based on JSON and XML. Also, all methods are completely supported, including GET, PUT, POST, PATCH, and DELETE.
 What are HTTP Status codes?
@@ -123,7 +123,7 @@ b. The resource owner authenticates and grants authorization.
 c. The client application receives an authorization grant.
 d. The client application exchanges the authorization grant for an access token from the authorization server.
 e. The client application uses the access token to access protected resources on the resource server.
-OATH and OATH2.0
+### OATH and OATH2.0
 OAuth (Open Authorization) is an open standard for access delegation commonly used to grant websites or applications limited access to a user's information without exposing the user's credentials. OAuth has gone through several iterations, with OAuth 1.0 and OAuth 2.0 being the most well-known. Here's a comparison of the two:
 OAuth 1.0
 Features:
@@ -149,7 +149,7 @@ e. The client application uses the access token to access protected resources on
 
 OAuth 2.0 provides several grant types, including Authorization Code Grant, Implicit Grant, Resource Owner Password Credentials Grant, and Client Credentials Grant, allowing different levels of access and usage scenarios.
 
-rest assured method chaining?
+### rest assured method chaining?
 Ans:
 In object-oriented programming languages, method chaining is a typical syntax for invoking numerous method calls. Each method returns an object, allowing multiple calls to be chained together in a single line without the need for variables to hold interim results.
 For example in rest assured all methods chained together with dots.
@@ -234,7 +234,7 @@ Ans:
 
     }
 
-path params and query params and how to use them?
+### path params and query params and how to use them?
 Path params are used to identify resources on the server while query params are used to sort/filter resources. Query params are key-value-like pairs that appear after the question mark in the URL while path params come before the question mark.
 How to pass Path Param:
 @Test
